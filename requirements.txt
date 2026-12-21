@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+graphviz
+reportlab
+openpyxl
