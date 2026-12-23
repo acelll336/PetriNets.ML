@@ -4,3 +4,4 @@ numpy
 graphviz
 reportlab
 openpyxl
+matplotlib
